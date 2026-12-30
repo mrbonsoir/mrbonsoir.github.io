@@ -19,17 +19,17 @@ Color Scientist with a strong background in color transforms, HDR imaging, and d
 
 ## Skills
 
-| Domaine | Détails |
-| --- | --- |
-| Programming | Python, PyTorch, scikit-learn, pandas |
-| Development tools | git, VS Code, AI coding agent |
-| Softwares | Nuke, Maya, TouchDesigner |
-| Languages | French (native), English (near-native), German (B2.2), Norwegian (basis) |
-| Certificates | Deep Neural Networks with PyTorch by IBM on Coursera, Google AI Essentials |
+| Domains | | Details |
+| :--- | :-: | :--- |
+| Programming  | | Python, PyTorch, scikit-learn, Pandas, Plotly Dash |
+| Dev Tools | | git, VS Code, AI coding agent |
+| Softwares | | Blender, Nuke, Maya, TouchDesigner |
+| Languages | | French (native), English (near-native), German (B2.2), Norwegian (basis) |
+| Certificates | | Deep Neural Networks with PyTorch by IBM on Coursera, Google AI Essentials |
 
 ## Experience
 
-### Optical Designer — CAE, Montreal, Canada
+### Optical Designer | CAE, Montreal, CAN
 *Nov 2024 – Present*
 
 - Design immersive display systems for flight simulators.
@@ -38,37 +38,37 @@ Color Scientist with a strong background in color transforms, HDR imaging, and d
 - Translate display requirements from authorities into technical specifications for hardware/software teams.
 - Submit patent applications for new display technologies.
 
-### Senior Color Scientist — DNEG, Montreal, Canada
+### Senior Color Scientist | DNEG, Montreal, CAN
 *Jul 2022 – May 2024*
 
 - Supervising the color pipeline in OCIO/ACES for VFX shows.
 - Color support from image ingestion to delivery.
 - Developing algorithms for display calibration for multiple display technologies.
 
-### Senior Color Scientist — FORVIA IRYStec Inc., Montreal, Canada
+### Senior Color Scientist | FORVIA IRYStec Inc., Montreal, CAN
 *Feb 2017 – Jun 2022*
 
 - Developing and testing algorithms for perceptual displays, HDR pipeline.
 - Providing expertise in display technologies (OLED, LED, LCD).
 - Color matching for immersive display and patent submission.
 
-### Chief Scientist — Heyshops, Berlin, Germany
+### Chief Scientist | Heyshops, Berlin, DE
 *May – Aug 2016*
 
 - Applying NLP techniques for classification of fashion text data.
 - Led the productization of the developed algorithms.
 
-### R&D VR Scientist (contract) — Viorama, Berlin, Germany
+### R&D VR Scientist (contract) | Viorama, Berlin, DE
 *Jan – Feb 2016*
 
 - Worked on the technology for immersive video acquisition with a smartphone.
 
-### R&D Intern in CV — EyeEm, Berlin, Germany
+### R&D Intern in CV | EyeEm, Berlin, DE
 *Jun – Sep 2015*
 
 - Worked on data annotation for AI image search product.
 
-### Applied Researcher in Computer Vision — Fraunhofer FOKUS, Berlin, Germany
+### Applied Researcher in CV | Fraunhofer FOKUS, Berlin, DE
 *2008 – 2014*
 
 For all the projects below, I worked on the technology, and on developing new partnerships and customer relationships:
@@ -79,29 +79,29 @@ For all the projects below, I worked on the technology, and on developing new pa
 - **ESWT FUS**: Extra-Corporal Shock Wave Therapy Focus Ultra Sound project, collaborative project within Fraunhofer society (FIRST, MEVIS, EMI, ITWM and SCAI).
 - **ENDOGUIDE**: Object tracking from a video stream acquired by an endoscope camera.
 
-### Post-Doc researcher — Gjøvik University College, Gjøvik, Norway
+### Post-Doc researcher | Gjøvik University College, Gjøvik, NO
 *2007 – 2008*
 
 - Industry project with the Norwegian company TOMRA, SINTEF and Gjøvik University College. Optimization of light source and sensor configuration for object recognition.
 
-### Engineer apprentice — Océ Canon, Créteil, France
+### Engineer apprentice | Océ Canon, Créteil, FR
 *2001 – 2002*
 
 - R&D in multi-colorant wide format printing (color management, colorant separation, halftoning).
 
-### Blogger/Spotter — Spotted By Locals, Montreal, Canada
+### Blogger/Spotter | Spotted By Locals, Montreal, CAN
 *2013 – Present*
 
 - Writing for the Berlin then Montreal **Spotted By Locals** city guide.
 
 ## Education
 
-### PhD Image and Signal Processing — ParisTech / Gjøvik University College
+### PhD Image and Signal Processing | ParisTech / Gjøvik University College
 *2003 – 2007 · Paris / Gjøvik, France / Norway*
 
 - Thesis title: **Spectral color reproduction: model based and vector error diffusion approaches**
 
-### Master Image Processing — Pierre & Marie Curie – Paris VI
+### Master Image Processing | Pierre & Marie Curie – Paris VI
 *1999 – 2002 · Paris, France*
 
 I took part in the Robocup 2002 in Fukuoka for my academic project (camera calibration, tracking, AI) and did an internship at Océ Canon.
